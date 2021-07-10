@@ -18,4 +18,12 @@
 
 # VFX Interface
 
+![](https://github.com/arnoGalvez/VkRuna/blob/master/images/wiki/vfx-ui.png)
+
+* **Capacity**: The number of particles. Note: Will be set to the smallest multiple of 32 that is greater than the supplied value.
+* **Life min/max**: The minimum and maximum lifetime of a particle, in seconds. Whenever a particle is instantiated, its life is set to a number randomly picked in this interval.
+* **Spawn rate**: The number of particles to spawn per second. The total number of particles will not excess capacity.
+
+* Particle attributes
+
 
