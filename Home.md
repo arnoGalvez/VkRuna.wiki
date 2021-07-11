@@ -1,4 +1,4 @@
-⚠ Before doing anything, make sure your GPU drivers are up to date, or at leat not too old. Otherwise, you might encounter an error when instantiating Vulkan. 
+⚠ Before doing anything, make sure your GPU drivers are up to date, or at leat not too old. If not, you might encounter an error when instantiating Vulkan. 
 
 # Index
 
