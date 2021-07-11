@@ -86,6 +86,8 @@ A console is created when lauching the application. It is used to log various th
 
 # VFX shaders
 
+This VFX editor is shader based. After selecting your shaders as explained above, edit them using your favorite editor, save your changes, then hit the **Reload** button to reload all shaders from disk.
+
 ## Declaring uniform variables
 
 Uniform are declared using a custom block syntax. They will be exposed in the UI.
