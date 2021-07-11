@@ -6,6 +6,7 @@ Before doing anything, make sure your GPU drivers are up to date.
 - [VFX UI](#vfx-ui)
   - [VFX attributes](#vfx-attributes)
   - [Saving](#saving)
+- [Console](#console)
 - [Camera controls](#camera-controls)
 - [VFX shaders](#vfx-shaders)
   - [Declaring uniform variables](#declaring-uniform-variables)
@@ -73,6 +74,9 @@ Every uniform variables declared in a shader custom block will be listed on the 
 
 To save a VFX, click the **Reload** button to make sure attributes marked with a ♻ are updated, then click on the **Save** button.
 
+# Console
+
+A console is created when lauching the application. It is used to log various things, such as shader compilations errors.
 
 # Camera controls
 
