@@ -1,8 +1,14 @@
 # Index
 
 - [Opening a VFX](#opening-a-vfx)
-  - [General documentation](#general-documentation)
-- [VFX interface](#vfx-interface)
+- [VFX UI](#vfx-ui)
+  - [VFX attributes](#vfx-attributes)
+  - [Saving](#saving)
+- [VFX shaders](#vfx-shaders)
+  - [Common functions and variables](#common-functions-and-variables)
+  - [Compute shader](#compute-shader)
+  - [Vertex shader](#vertex-shader)
+  - [Fragment shader](#fragment-shader)
 - [Example](#example)
 
 ----
@@ -17,11 +23,15 @@
 
 ![](https://github.com/arnoGalvez/VkRuna/blob/master/images/wiki/vfx-explorer.png)
 
-# VFX Interface
+# VFX UI
 
 ![](https://github.com/arnoGalvez/VkRuna/blob/master/images/wiki/vfx-ui.png)
 
-* **Capacity**:
+## VFX attributes
+
+_Elements marked with a ♻ need the user to use the **Reload** button to actually update the VFX._
+
+* **Capacity** ♻:
 
 The number of particles. Note: Will be set to the smallest multiple of 32 that is greater than the supplied value.
 
@@ -35,9 +45,25 @@ The number of particles to spawn per second. The total number of particles will 
 
 ***
 
-* **Particle attributes**:
+* **Particle attributes** ♻:
 
 Add a particle attribute of some type. Each particle attribute translate to a field in the **Particle_t** structure exposed in shaders.
 Click on the type to change it. Click on the text input field to set attribute name. Click on ➖ to remove the attribute.
 
+***
+
+* **Pipelines** ♻:
+
+A VFX relies on two pipelines to update particles and to render them: a compute and a graphics pipeline.
+
+The **compute pipeline** is made of a compute shader (file extension must be .comp).  
+The **graphics pipeline** is made of a vertex shader and a fragment shader (file extensions must be .vert and .frag respectively).  
+Every uniform variables declared in a custom block will be listed on the UI, they can be changed in real time, without the need to hit reload.
+
+
+## Saving
+
+To save a VFX, click the **Reload** button to make sure attributes marked with a ♻ are updated, then click on the **Save** button.
+
+***
 
