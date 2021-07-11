@@ -137,7 +137,7 @@ A function with the following prototype needs to be declared. **VertexMain** ret
 vec4 VertexMain(Particle_t particle);
 ```
 
-These functions are available to use in a vertex shader:
+These functions and macros are available to use in a vertex shader:
 ```glsl
 uint GetParticleID();
 float GetLife();
@@ -155,7 +155,6 @@ vec3 GetNormal();
 
 ## Fragment shader
 
-
 A function with the following prototype needs to be declared. Typically, you want to add an _out_ variable to write to the framebuffer. 
 
 ```glsl
@@ -165,7 +164,7 @@ layout (location = 0) out vec4 fragColor;
 void FragmentMain();
 ```
 
-These functions are available to use in a fragment shader:
+These functions and macros are available to use in a fragment shader:
 ```glsl
 vec2 GetUV();
 
@@ -174,10 +173,6 @@ vec2 GetUV();
 
 // Cube primitive only:
 #define PRIMITIVE_CUBE
-#define CUBE_FACE_XY 0
-#define CUBE_FACE_XZ 1
-#define CUBE_FACE_YZ 2
-int GetFaceID();
 // face normal
 vec3 GetNormal();
 ```
