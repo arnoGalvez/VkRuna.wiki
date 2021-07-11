@@ -61,7 +61,8 @@ A VFX relies on two pipelines to update particles and to render them: a compute 
 The **compute pipeline** is made of a compute shader (file extension must be .comp).  
 The **graphics pipeline** is made of a vertex shader and a fragment shader (file extensions must be .vert and .frag respectively).  
 To change a shader, click on its path, then choose one using the file explorer.  
-The render primitive can be changed to either **Quad** or **Cube**. Right now, a quad primitives will set the pipeline to a basic transparent one, and the cube primitive will set it to an opaque one.
+
+The **render primitive** can be changed to either **Quad** or **Cube**. Right now, a quad primitive will set the pipeline to a basic transparent one, and the cube primitive will set it to an opaque one.
 
 Every uniform variables declared in a shader custom block will be listed on the UI, they can be changed in real time, without the need to hit reload.
 
