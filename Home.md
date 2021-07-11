@@ -137,7 +137,7 @@ A function with the following prototype needs to be declared. **VertexMain** ret
 vec4 VertexMain(Particle_t particle);
 ```
 
-These functions are available to use in a compute shader:
+These functions are available to use in a vertex shader:
 ```glsl
 uint GetParticleID();
 float GetLife();
@@ -165,7 +165,7 @@ layout (location = 0) out vec4 fragColor;
 void FragmentMain();
 ```
 
-These functions are available to use in a compute shader:
+These functions are available to use in a fragment shader:
 ```glsl
 vec2 GetUV();
 
