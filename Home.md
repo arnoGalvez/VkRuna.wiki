@@ -125,7 +125,7 @@ float GetLifeMax();
 
 ## Compute shader
 
-Two functions with the following prototypes need to be declared. **Init** is called when a particle is instantiated, **Update** is called every frame to update a particle.
+Two functions with the following prototypes need to be defined. **Init** is called when a particle is instantiated, **Update** is called every frame to update a particle.
 ```glsl
 void Init(inout Particle_t particle);
 void Update(inout Particle_t particle);
@@ -139,7 +139,7 @@ float GetLife();
 
 ## Vertex shader
 
-A function with the following prototype needs to be declared. **VertexMain** returns a screen position that will be used to initialize _gl_Position_.
+A function with the following prototype needs to be defined. **VertexMain** returns a screen position that will be used to initialize _gl_Position_.
 
 ```glsl
 vec4 VertexMain(Particle_t particle);
@@ -163,7 +163,7 @@ vec3 GetNormal();
 
 ## Fragment shader
 
-A function with the following prototype needs to be declared. Typically, you want to add an _out_ variable to write to the framebuffer. 
+A function with the following prototype needs to be defined. Typically, you want to add an _out_ variable to write to the framebuffer. 
 
 ```glsl
 layout (location = 0) out vec4 fragColor;
