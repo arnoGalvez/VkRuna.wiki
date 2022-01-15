@@ -25,6 +25,7 @@
 ![](https://github.com/arnoGalvez/VkRuna/blob/master/images/wiki/add-vfx.png)
 
 2. Using the newly opened file explorer, navigate to the desired folder. To open a VFX, select it, then click on **OK** at the bottom left of the panel. To create a VFX, type its name in the text field at the bottom of the panel, then click on **OK**.
+VFX Samples can be found in `renderprogs/samples`
 
 ![](https://github.com/arnoGalvez/VkRuna/blob/master/images/wiki/vfx-explorer.png)
 
