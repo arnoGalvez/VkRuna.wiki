@@ -1,4 +1,4 @@
-⚠ Before doing anything, make sure your GPU drivers are up to date, or at leat not too old. If not, you might encounter an error when instantiating Vulkan. 
+⚠ Before doing anything, make sure your GPU drivers are up to date, or at least not too old. If not, you might encounter an error when instantiating Vulkan. 
 
 # Index
 
@@ -41,7 +41,7 @@ _Elements marked with a ♻ need the user to use the **Reload** button to actual
 
 The number of particles. Note: Will be set to the smallest multiple of 32 that is greater than the supplied value.
 
-* **Life min/max**:
+* **Life min/max** ♻:
 
 The minimum and maximum lifetime of a particle, in seconds. Whenever a particle is instantiated, its life is set to a number randomly picked in this interval.
 
